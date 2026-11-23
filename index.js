@@ -8,7 +8,12 @@ var server = http.createServer(function (req, res) {
     // Obtener la ruta del archivo index.html
     var indexPath = path.join(__dirname, 'public', 'index.html');
     // Si la petición es para la ruta principal, enviar el archivo index.html
-    if (req.url === '/') {
+    if (req.url === '/legacy') {
+        res.writeHead(301, { Location: '/legacy/' });
+        res.end();
+    } else if (req.url === '/legacy/') {
+        sendfile(path.join(__dirname, 'public', 'legacy', 'index.html'), res);
+    } else if (req.url === '/') {
         sendfile(indexPath, res)
 
     }else {

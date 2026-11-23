@@ -15,34 +15,6 @@ if (navClose) {
     });
 }
 
-/* WEB PROJECTS (temporarily disabled; restore with the #web HTML section)
-var renderWebProjects = function (data) {
-    var container = document.getElementById('web-projects-container');
-    if (!container) {
-        return;
-    }
-
-    data = i18n.localizeData(data);
-
-    container.innerHTML = data.items.map(function (item, index) {
-        return "<article class=\"article" + (index + 1) + "\">\n" +
-            "<div class=\"visiblediv\">\n" +
-            "<img src=\"" + item.image + "\" alt=\"" + item.alt + "\">\n" +
-            "</div>\n" +
-            "<div class=\"invisiblediv\">\n" +
-            "<p>" + item.description + "</p>\n" +
-            "<a href=\"" + item.url + "\" target=\"_blank\">" + item.linkText + " &gt;</a>\n" +
-            "</div>\n" +
-            "</article>";
-    }).join('');
-
-    var sectionTitle = container.closest('section').querySelector('.sectiontitle');
-    if (sectionTitle) {
-        sectionTitle.textContent = data.sectionTitle;
-    }
-};
-*/
-
 var selectedOtherProjectTag = null;
 var renderOtherProjects = function (data) {
     var container = document.getElementById('other-projects-container');
@@ -174,8 +146,6 @@ var renderLocalizedData = function () {
     });
 };
 myDocument.addEventListener('languagechange', renderLocalizedData);
-// WEB PROJECTS (temporarily disabled; restore with renderWebProjects and the #web HTML section)
-// loadJsonData('data/web-projects.json', renderWebProjects);
 loadJsonData('data/other-projects.json', renderOtherProjects);
 loadJsonData('data/skills.json', renderSkills);
 loadJsonData('data/contact.json', renderContact);

@@ -7,7 +7,6 @@
             nav: {
                 home: 'Inicio',
                 about: 'Sobre mí',
-                web: 'Web',
                 other: 'Proyectos',
                 skills: 'Habilidades',
                 contact: 'Contacto'
@@ -17,12 +16,17 @@
                 projects: 'Proyectos',
                 contact: 'Contactar'
             },
+            projects: {
+                legacyLink: 'Ver proyectos antiguos y de aprendizaje'
+            },
+            legacy: {
+                back: 'Volver a proyectos'
+            },
             about: {
                 title: 'Sobre mí',
                 description: 'Soy un programador residente al norte de León, centrado en el frontend, como buen autodidacta tengo gran capacidad de adaptación y me mantengo aprendiendo cosas nuevas.<br><br>Di mis primeros pasos programando en Android con Java y Kotlin. He hecho pequeños backends en Go, NestJs y Spring Boot.<br>Empecé en web por mi cuenta usando React y SCSS, tras eso estuve un año trabajando para Talento Solutions usando principalmente Angular y NestJs; apoyado en Docker, Swagger y Git para el trabajo en equipo.<br><br>Actualmente trabajo en Integramedia Digital haciendo tiendas online en un stack híbrido de Vue y .Net y aplicaciones de uso interno en Brazor. También me he acostumbrado a manejar Azure y SQL desde que estoy aquí.'
             },
             sections: {
-                web: 'Proyectos web',
                 other: 'Proyectos',
                 skills: 'Habilidades',
                 contact: 'Contacto'
@@ -34,7 +38,6 @@
             nav: {
                 home: 'Home',
                 about: 'About me',
-                web: 'Web',
                 other: 'Projects',
                 skills: 'Skills',
                 contact: 'Contact'
@@ -44,12 +47,17 @@
                 projects: 'Projects',
                 contact: 'Get in touch'
             },
+            projects: {
+                legacyLink: 'Browse older learning projects'
+            },
+            legacy: {
+                back: 'Back to projects'
+            },
             about: {
                 title: 'About me',
                 description: 'I am a developer based in northern León, focused on frontend development. As a self-taught developer, I adapt quickly and keep learning new things.<br><br>I took my first steps programming Android apps with Java and Kotlin. I have also built small backends with Go, NestJS and Spring Boot.<br>I started in web development on my own using React and SCSS. After that, I spent a year working for Talento Solutions, mainly with Angular and NestJS, supported by Docker, Swagger and Git for teamwork.<br><br>I currently work at Integramedia Digital, building online stores with a hybrid Vue and .NET stack and internal-use applications with Blazor. I have also become used to working with Azure and SQL.'
             },
             sections: {
-                web: 'Web projects',
                 other: 'Other projects',
                 skills: 'Skills',
                 contact: 'Contact'

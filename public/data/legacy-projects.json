@@ -1,7 +1,7 @@
 {
     "sectionTitle": {
-        "es": "Proyectos web",
-        "en": "Web projects"
+        "es": "Proyectos legacy",
+        "en": "Legacy projects"
     },
     "items": [
         {
@@ -174,5 +174,9 @@
                 }
             ]
         }
-    ]
+    ],
+    "sectionDescription": {
+        "es": "Proyectos antiguos y ejercicios de aprendizaje que conservo por cariño y contexto. Reflejan etapas anteriores: no son una referencia vigente de mi trabajo actual.",
+        "en": "Older projects and learning exercises I keep for their personal value and context. They reflect earlier stages and are not a current reference for my work."
+    }
 }

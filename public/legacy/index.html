@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyectos antiguos y ejercicios de aprendizaje conservados por cariño y contexto.">
+    <title>Proyectos legacy | AGReg Portfolio</title>
+    <script src="../js/themes.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="../css/mystyle.css">
+    <link rel="stylesheet" href="../css/legacy-projects.css">
+</head>
+<body>
+    <header class="legacy-header">
+        <a class="legacy-back" href="../" data-i18n="legacy.back">Volver a proyectos</a>
+        <div class="legacy-controls">
+            <label class="sr-only" for="language-select" data-i18n="language.label">Seleccionar idioma</label>
+            <select id="language-select" class="language-select" aria-label="Seleccionar idioma">
+                <option value="es">Español</option>
+                <option value="en">English</option>
+            </select>
+            <button class="legacy-theme-toggle" id="light-mode" type="button" aria-label="Cambiar tema">
+                <i class="bx bx-sun" aria-hidden="true"></i>
+            </button>
+        </div>
+    </header>
+    <main class="legacy-main">
+        <section class="legacy-intro" aria-labelledby="legacy-title">
+            <p class="legacy-eyebrow">AGReg · PORTFOLIO</p>
+            <h1 id="legacy-title" class="legacy-title"></h1>
+            <p id="legacy-description" class="legacy-description"></p>
+        </section>
+        <section class="legacy-projects" aria-label="Legacy projects">
+            <div id="legacy-projects-container" class="legacy-projects-grid"></div>
+        </section>
+    </main>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/legacy-projects.js"></script>
+</body>
+</html>

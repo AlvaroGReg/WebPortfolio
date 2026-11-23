@@ -33,13 +33,6 @@
                             <p data-i18n="nav.about">Sobre mí</p>
                         </li>
                     </a>
-                    <!-- WEB PROJECTS NAVIGATION (temporarily disabled; restore together with the section below)
-                    <a onclick='wrapperScroll(-200)' id="sectionweb">
-                        <li>
-                            <p data-i18n="nav.web">Web</p>
-                        </li>
-                    </a>
-                    -->
                     <a onclick='wrapperScroll(-200)' id="sectionother">
                         <li>
                             <p data-i18n="nav.other">Proyectos</p>
@@ -77,9 +70,6 @@
         <div class="margindots">
             <span class="dot marked" id="dothome" onclick='wrapperScroll("0")'></span>
             <span class="dot" id="dotabout" onclick='wrapperScroll("-100")'></span>
-            <!-- WEB PROJECTS DOT (temporarily disabled; restore together with the section below)
-            <span class="dot" id="dotweb" onclick='wrapperScroll("-200")'></span>
-            -->
             <span class="dot" id="dotother" onclick='wrapperScroll("-200")'></span>
             <span class="dot" id="dotskills" onclick='wrapperScroll("-300")'></span>
             <span class="dot" id="dotcontact" onclick='wrapperScroll("-400")'></span>
@@ -121,14 +111,6 @@
                     <a class="button" onclick='wrapperScroll("-400")' data-i18n="home.contact">Contactar</a>
                 </div>
             </section>
-            <!-- WEB PROJECTS (temporarily disabled; restore this block and its navigation above together)
-            <section class="webprojects" id="web">
-                <div>
-                    <h2 class="sectiontitle" data-i18n="sections.web">Proyectos web</h2>
-                </div>
-                <div class="articlescontainer" id="web-projects-container"></div>
-            </section>
-            -->
             <!--OTHER PROJECTS-->
             <section class="otherprojects" id="other">
                 <div>
@@ -136,6 +118,7 @@
                 </div>
                 <div class="project-tags" id="other-project-tags" aria-label="Project filters"></div>
                 <div class="projectscontainer" id="other-projects-container"></div>
+                <a class="legacy-link" href="legacy/" data-i18n="projects.legacyLink">Ver proyectos antiguos y de aprendizaje</a>
             </section>
             <!--SKILLS-->
             <section class="skills" id="skills">
