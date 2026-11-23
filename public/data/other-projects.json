@@ -1,149 +1,453 @@
 {
-    "sectionTitle": { "es": "Mis proyectos", "en": "My projects" },
-    "filtersLabel": { "es": "Filtrar proyectos por tecnología o práctica", "en": "Filter projects by technology or practice" },
+    "sectionTitle": {
+        "es": "Mis proyectos",
+        "en": "My projects"
+    },
+    "filtersLabel": {
+        "es": "Filtrar proyectos por tecnología o práctica",
+        "en": "Filter projects by technology or practice"
+    },
     "items": [
         {
-            "title": { "es": "EZ-Nihongo", "en": "EZ-Nihongo" },
-            "description": { "es": "Web responsive para aprender japonés, desarrollada con Vue y ASP.NET Core.", "en": "Responsive website for learning Japanese, built with Vue and ASP.NET Core." },
-            "url": "https://alvarogreg.github.io/ez-nihongo-web/#/",
+            "title": {
+                "es": "EZ-Nihongo",
+                "en": "EZ-Nihongo"
+            },
+            "description": {
+                "es": "Web responsive para aprender japonés, desarrollada con Vue y ASP.NET Core.",
+                "en": "Responsive website for learning Japanese, built with Vue and ASP.NET Core."
+            },
+            "url": "https://ez-nihongo.up.railway.app/#/",
             "image": "res/other/ez-nihongo.webp",
-            "alt": { "es": "Captura de EZ-Nihongo", "en": "EZ-Nihongo screenshot" },
-            "linkText": { "es": "Visitar sitio", "en": "Visit site" },
+            "alt": {
+                "es": "Captura de EZ-Nihongo",
+                "en": "EZ-Nihongo screenshot"
+            },
+            "linkText": {
+                "es": "Visitar sitio",
+                "en": "Visit site"
+            },
             "tags": [
-                { "id": "vue", "label": { "es": "Vue", "en": "Vue" } },
-                { "id": "aspnet-core", "label": { "es": "ASP.NET Core", "en": "ASP.NET Core" } },
-                { "id": "fullstack", "label": { "es": "Full stack", "en": "Full stack" } },
-                { "id": "responsive-design", "label": { "es": "Diseño responsive", "en": "Responsive design" } }
+                {
+                    "id": "vue",
+                    "label": {
+                        "es": "Vue",
+                        "en": "Vue"
+                    }
+                },
+                {
+                    "id": "aspnet-core",
+                    "label": {
+                        "es": "ASP.NET Core",
+                        "en": "ASP.NET Core"
+                    }
+                },
+                {
+                    "id": "fullstack",
+                    "label": {
+                        "es": "Full stack",
+                        "en": "Full stack"
+                    }
+                },
+                {
+                    "id": "spec-driven-development",
+                    "label": {
+                        "es": "Spec-Driven Development (SDD)",
+                        "en": "Spec-Driven Development (SDD)"
+                    }
+                },
+                {
+                    "id": "ai-agent-orchestration",
+                    "label": {
+                        "es": "Orquestación de agentes de IA",
+                        "en": "AI Agent Orchestration"
+                    }
+                }
             ]
         },
         {
-            "title": { "es": "SnippetDome", "en": "SnippetDome" },
-            "description": { "es": "Aplicación fullstack con Weils-Go y React-Ts", "en": "Fullstack project using Weils-Go and React-Ts." },
+            "title": {
+                "es": "GasEs",
+                "en": "GasEs"
+            },
+            "description": {
+                "es": "Observatorio de datos del gasóleo C en España, con precios provinciales e históricos.",
+                "en": "Spanish heating-oil data observatory with provincial prices and historical trends."
+            },
+            "url": "https://gas-es.up.railway.app/",
+            "image": "res/other/gas-es.svg",
+            "alt": {
+                "es": "Ilustración de GasEs, datos de gasóleo C",
+                "en": "GasEs illustration, heating oil data"
+            },
+            "linkText": {
+                "es": "Visitar sitio",
+                "en": "Visit site"
+            },
+            "tags": [
+                {
+                    "id": "react",
+                    "label": {
+                        "es": "React",
+                        "en": "React"
+                    }
+                },
+                {
+                    "id": "nestjs",
+                    "label": {
+                        "es": "NestJS",
+                        "en": "NestJS"
+                    }
+                },
+                {
+                    "id": "postgresql",
+                    "label": {
+                        "es": "PostgreSQL",
+                        "en": "PostgreSQL"
+                    }
+                },
+                {
+                    "id": "spec-driven-development",
+                    "label": {
+                        "es": "Spec-Driven Development (SDD)",
+                        "en": "Spec-Driven Development (SDD)"
+                    }
+                },
+                {
+                    "id": "ai-agent-orchestration",
+                    "label": {
+                        "es": "Orquestación de agentes de IA",
+                        "en": "AI Agent Orchestration"
+                    }
+                },
+                {
+                    "id": "fullstack",
+                    "label": {
+                        "es": "Full stack",
+                        "en": "Full stack"
+                    }
+                }
+            ]
+        },
+        {
+            "title": {
+                "es": "Dockerino Lamborgino",
+                "en": "Dockerino Lamborgino"
+            },
+            "description": {
+                "es": "Launcher de escritorio para Windows que organiza proyectos de desarrollo y ejecuta acciones configuradas en terminales interactivos.",
+                "en": "Windows desktop launcher for organizing development projects and running configured actions in interactive terminals."
+            },
+            "url": "https://github.com/AlvaroGReg/dockerino-lamborgino",
+            "image": "res/other/dockerino-lamborgino-icon.svg",
+            "alt": {
+                "es": "Icono de Dockerino Lamborgino",
+                "en": "Dockerino Lamborgino icon"
+            },
+            "linkText": {
+                "es": "Ver repositorio",
+                "en": "View repository"
+            },
+            "tags": [
+                {
+                    "id": "dotnet",
+                    "label": {
+                        "es": ".NET",
+                        "en": ".NET"
+                    }
+                },
+                {
+                    "id": "cli",
+                    "label": {
+                        "es": "CLI",
+                        "en": "CLI"
+                    }
+                },
+                {
+                    "id": "spec-driven-development",
+                    "label": {
+                        "es": "Spec-Driven Development (SDD)",
+                        "en": "Spec-Driven Development (SDD)"
+                    }
+                },
+                {
+                    "id": "ai-agent-orchestration",
+                    "label": {
+                        "es": "Orquestación de agentes de IA",
+                        "en": "AI Agent Orchestration"
+                    }
+                }
+            ]
+        },
+        {
+            "title": {
+                "es": "SnippetDome",
+                "en": "SnippetDome"
+            },
+            "description": {
+                "es": "Aplicación fullstack con Weils-Go y React-Ts",
+                "en": "Fullstack project using Weils-Go and React-Ts."
+            },
             "url": "https://github.com/AlvaroGReg/SnippetsDome",
             "image": "res/other/snippets.png",
-            "alt": { "es": "Web Pokédex", "en": "Pokédex website" },
-            "linkText": { "es": "Ver repositorio", "en": "View project" },
+            "alt": {
+                "es": "Web Pokédex",
+                "en": "Pokédex website"
+            },
+            "linkText": {
+                "es": "Ver repositorio",
+                "en": "View project"
+            },
             "tags": [
-                { "id": "go", "label": { "es": "Go", "en": "Go" } },
-                { "id": "react", "label": { "es": "React", "en": "React" } },
-                { "id": "typescript", "label": { "es": "TypeScript", "en": "TypeScript" } },
-                { "id": "fullstack", "label": { "es": "Full stack", "en": "Full stack" } },
-                { "id": "responsive-design", "label": { "es": "Diseño responsive", "en": "Responsive design" } }
+                {
+                    "id": "go",
+                    "label": {
+                        "es": "Go",
+                        "en": "Go"
+                    }
+                },
+                {
+                    "id": "react",
+                    "label": {
+                        "es": "React",
+                        "en": "React"
+                    }
+                },
+                {
+                    "id": "typescript",
+                    "label": {
+                        "es": "TypeScript",
+                        "en": "TypeScript"
+                    }
+                },
+                {
+                    "id": "fullstack",
+                    "label": {
+                        "es": "Full stack",
+                        "en": "Full stack"
+                    }
+                },
+                {
+                    "id": "spec-driven-development",
+                    "label": {
+                        "es": "Spec-Driven Development (SDD)",
+                        "en": "Spec-Driven Development (SDD)"
+                    }
+                },
+                {
+                    "id": "ai-agent-orchestration",
+                    "label": {
+                        "es": "Orquestación de agentes de IA",
+                        "en": "AI Agent Orchestration"
+                    }
+                }
             ]
         },
         {
-            "title": { "es": "Con4", "en": "Con4" },
-            "description": { "es": "Minijuego web con Vue, clásico Conecta 4", "en": "Web minigame using Vue. Classic Connect 4" },
+            "title": {
+                "es": "Con4",
+                "en": "Con4"
+            },
+            "description": {
+                "es": "Minijuego web con Vue, clásico Conecta 4",
+                "en": "Web minigame using Vue. Classic Connect 4"
+            },
             "url": "https://alvarogreg.github.io/Con4/",
             "image": "res/other/con4.webp",
-            "alt": { "es": "Con4", "en": "Con4" },
-            "linkText": { "es": "Jugar", "en": "Play" },
+            "alt": {
+                "es": "Con4",
+                "en": "Con4"
+            },
+            "linkText": {
+                "es": "Jugar",
+                "en": "Play"
+            },
             "tags": [
-                { "id": "vue", "label": { "es": "Vue", "en": "Vue" } },
-                { "id": "css", "label": { "es": "React", "en": "React" } },
-                { "id": "typescript", "label": { "es": "TypeScript", "en": "TypeScript" } },
-                { "id": "responsive-design", "label": { "es": "Diseño responsive", "en": "Responsive design" } },
-                { "id": "game-development", "label": { "es": "Desarrollo de videojuegos", "en": "Game development" } },
-                { "id": "physics", "label": { "es": "Físicas", "en": "Physics" } },
-                { "id": "frontend", "label": { "es": "Frontend", "en": "Frontend" } }
+                {
+                    "id": "vue",
+                    "label": {
+                        "es": "Vue",
+                        "en": "Vue"
+                    }
+                },
+                {
+                    "id": "css",
+                    "label": {
+                        "es": "React",
+                        "en": "React"
+                    }
+                },
+                {
+                    "id": "typescript",
+                    "label": {
+                        "es": "TypeScript",
+                        "en": "TypeScript"
+                    }
+                },
+                {
+                    "id": "game-development",
+                    "label": {
+                        "es": "Desarrollo de videojuegos",
+                        "en": "Game development"
+                    }
+                },
+                {
+                    "id": "physics",
+                    "label": {
+                        "es": "Físicas",
+                        "en": "Physics"
+                    }
+                },
+                {
+                    "id": "frontend",
+                    "label": {
+                        "es": "Frontend",
+                        "en": "Frontend"
+                    }
+                }
             ]
         },
         {
-            "title": { "es": "MechabellumUtil", "en": "MechabellumUtil" },
-            "description": { "es": "Herramienta para cálculo de unidades óptimas en videojuego 'Mechabellum'.", "en": "Tool for calculate optimum units on Mechabellum videogame." },
+            "title": {
+                "es": "MechabellumUtil",
+                "en": "MechabellumUtil"
+            },
+            "description": {
+                "es": "Herramienta para cálculo de unidades óptimas en videojuego 'Mechabellum'.",
+                "en": "Tool for calculate optimum units on Mechabellum videogame."
+            },
             "url": "https://alvarogreg.github.io/MechabellumUtil/",
             "image": "res/other/mechabellum.png",
-            "alt": { "es": "MechabellumUtil", "en": "MechabellumUtil" },
-            "linkText": { "es": "Ver proyecto", "en": "View project" },
+            "alt": {
+                "es": "MechabellumUtil",
+                "en": "MechabellumUtil"
+            },
+            "linkText": {
+                "es": "Ver proyecto",
+                "en": "View project"
+            },
             "tags": [
-                { "id": "frontend", "label": { "es": "Front-End", "en": "Front-End" } },
-                { "id": "javascript", "label": { "es": "JavaScript", "en": "JavaScript" } },
-                { "id": "algorithms", "label": { "es": "Algoritmos", "en": "Algorithms" } },
-                { "id": "frontend", "label": { "es": "Front-End", "en": "Front-End" } }
+                {
+                    "id": "frontend",
+                    "label": {
+                        "es": "Front-End",
+                        "en": "Front-End"
+                    }
+                },
+                {
+                    "id": "javascript",
+                    "label": {
+                        "es": "JavaScript",
+                        "en": "JavaScript"
+                    }
+                },
+                {
+                    "id": "algorithms",
+                    "label": {
+                        "es": "Algoritmos",
+                        "en": "Algorithms"
+                    }
+                },
+                {
+                    "id": "frontend",
+                    "label": {
+                        "es": "Front-End",
+                        "en": "Front-End"
+                    }
+                }
             ]
         },
         {
-            "title": { "es": "SudokuSolver", "en": "SudokuSolver" },
-            "description": { "es": "App android para resolver sudokus por recursión.", "en": "Android app that resolves sudokus by recursion" },
+            "title": {
+                "es": "SudokuSolver",
+                "en": "SudokuSolver"
+            },
+            "description": {
+                "es": "App android para resolver sudokus por recursión.",
+                "en": "Android app that resolves sudokus by recursion"
+            },
             "url": "https://github.com/AlvaroGReg/SudokuSolver2",
             "image": "res/other/sudoku-solver.png",
-            "alt": { "es": "SudokuSolver", "en": "SudokuSolver" },
-            "linkText": { "es": "Ver repositorio", "en": "View repository" },
+            "alt": {
+                "es": "SudokuSolver",
+                "en": "SudokuSolver"
+            },
+            "linkText": {
+                "es": "Ver repositorio",
+                "en": "View repository"
+            },
             "tags": [
-                { "id": "android", "label": { "es": "Android", "en": "Android" } },
-                { "id": "java", "label": { "es": "Java", "en": "Java" } },
-                { "id": "recursion", "label": { "es": "Recursión", "en": "Recursion" } },
-                { "id": "frontend", "label": { "es": "Front-End", "en": "Front-End" } }
+                {
+                    "id": "android",
+                    "label": {
+                        "es": "Android",
+                        "en": "Android"
+                    }
+                },
+                {
+                    "id": "java",
+                    "label": {
+                        "es": "Java",
+                        "en": "Java"
+                    }
+                },
+                {
+                    "id": "recursion",
+                    "label": {
+                        "es": "Recursión",
+                        "en": "Recursion"
+                    }
+                },
+                {
+                    "id": "frontend",
+                    "label": {
+                        "es": "Front-End",
+                        "en": "Front-End"
+                    }
+                }
             ]
         },
         {
-            "title": { "es": "TipsPro", "en": "TipsPro" },
-            "description": { "es": "Aplicación Android en kotlin de cálculo de propinas. Realizada haciendo curso oficial de AndroidDevelopers.", "en": "Android app on Kotlin that calculates tips. Made following AndroidDevelopers documentation." },
+            "title": {
+                "es": "TipsPro",
+                "en": "TipsPro"
+            },
+            "description": {
+                "es": "Aplicación Android en kotlin de cálculo de propinas. Realizada haciendo curso oficial de AndroidDevelopers.",
+                "en": "Android app on Kotlin that calculates tips. Made following AndroidDevelopers documentation."
+            },
             "url": "https://github.com/AlvaroGReg/TipsPro",
             "image": "res/other/tips-pro.png",
-            "alt": { "es": "TipsPro", "en": "TipsPro" },
-            "linkText": { "es": "Ver repositorio", "en": "View repository" },
+            "alt": {
+                "es": "TipsPro",
+                "en": "TipsPro"
+            },
+            "linkText": {
+                "es": "Ver repositorio",
+                "en": "View repository"
+            },
             "tags": [
-                { "id": "android", "label": { "es": "Android", "en": "Android" } },
-                { "id": "frontend", "label": { "es": "Front-End", "en": "Front-End" } },
-                { "id": "kotlin", "label": { "es": "Kotlin", "en": "Kotlin" } },
-                { "id": "responsive-design", "label": { "es": "Diseño responsive", "en": "Responsive design" } }
-            ]
-        },
-        {
-            "title": { "es": "Pokédex", "en": "Pokédex" },
-            "description": { "es": "Uno de mis primeros proyectos, aprendiendo a hacer consultas APIs externas en JavaScript.", "en": "One of my first projects for learning queries to external APIs in JavaScript." },
-            "url": "https://alvarogreg.github.io/Web-Pokedex/",
-            "image": "res/other/img-pokedex.png",
-            "alt": { "es": "Web Pokédex", "en": "Pokédex website" },
-            "linkText": { "es": "Ver proyecto", "en": "View project" },
-            "tags": [
-                { "id": "javascript", "label": { "es": "JavaScript", "en": "JavaScript" } },
-                { "id": "rest-api", "label": { "es": "API REST", "en": "REST API" } },
-                { "id": "frontend", "label": { "es": "Frontend", "en": "Frontend" } }
-            ]
-        },
-        {
-            "title": { "es": "Lagos Glaciares", "en": "Glacial Lakes" },
-            "description": { "es": "Web de turismo centrada en explorar Bootstrap. Sin responsive.", "en": "Tourism website focused on exploring Bootstrap. No responsive." },
-            "url": "https://alvarogreg.github.io/LakesWeb/",
-            "image": "res/webprojects/lakes.png",
-            "alt": { "es": "Lagos Glaciares", "en": "Glacial Lakes" },
-            "linkText": { "es": "Visitar sitio", "en": "Visit site" },
-            "tags": [
-                { "id": "html", "label": { "es": "HTML", "en": "HTML" } },
-                { "id": "frontend", "label": { "es": "Front-End", "en": "Front-End" } },
-                { "id": "css", "label": { "es": "CSS", "en": "CSS" } },
-                { "id": "bootstrap", "label": { "es": "Bootstrap", "en": "Bootstrap" } }
-            ]
-        },
-        {
-            "title": { "es": "Casa Rural Trefacio", "en": "Trefacio Country House" },
-            "description": { "es": "Landing page por encargo para una casa rural, destacando la galería y los enlaces sociales.", "en": "Commissioned landing page for a country house, highlighting its gallery and social links." },
-            "url": "https://alvarogreg.github.io/CasaRural/",
-            "image": "res/webprojects/casarural.png",
-            "alt": { "es": "Portada casa rural", "en": "Country house cover" },
-            "linkText": { "es": "Visitar sitio", "en": "Visit site" },
-            "tags": [
-                { "id": "html", "label": { "es": "HTML", "en": "HTML" } },
-                { "id": "css", "label": { "es": "CSS", "en": "CSS" } },
-                { "id": "landing-page", "label": { "es": "Landing page", "en": "Landing page" } },
-                { "id": "responsive-design", "label": { "es": "Diseño responsive", "en": "Responsive design" } }
-            ]
-        },
-        {
-            "title": { "es": "Super Bob Spang", "en": "Super Bob Spang" },
-            "description": { "es": "Sin terminar. Videojuego arcade retro programado desde cero con físicas de burbujas y animaciones propias.", "en": "Ongoing. Retro arcade game programmed from scratch, with bubble physics and custom animations." },
-            "url": "https://github.com/AlvaroGReg/SuperPang-web-2023",
-            "image": "res/other/img-bobspang.png",
-            "alt": { "es": "Captura del proyecto", "en": "Project screenshot" },
-            "linkText": { "es": "Ver repositorio", "en": "View repository" },
-            "tags": [
-                { "id": "javascript", "label": { "es": "JavaScript", "en": "JavaScript" } },
-                { "id": "html", "label": { "es": "HTML", "en": "HTML" } },
-                { "id": "css", "label": { "es": "CSS", "en": "CSS" } },
-                { "id": "game-development", "label": { "es": "Desarrollo de videojuegos", "en": "Game development" } },
-                { "id": "physics", "label": { "es": "Físicas", "en": "Physics" } }
+                {
+                    "id": "android",
+                    "label": {
+                        "es": "Android",
+                        "en": "Android"
+                    }
+                },
+                {
+                    "id": "frontend",
+                    "label": {
+                        "es": "Front-End",
+                        "en": "Front-End"
+                    }
+                },
+                {
+                    "id": "kotlin",
+                    "label": {
+                        "es": "Kotlin",
+                        "en": "Kotlin"
+                    }
+                }
             ]
         }
     ]

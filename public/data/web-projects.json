@@ -1,21 +1,178 @@
 {
-    "sectionTitle": { "es": "Proyectos web", "en": "Web projects" },
+    "sectionTitle": {
+        "es": "Proyectos web",
+        "en": "Web projects"
+    },
     "items": [
         {
-            "title": { "es": "Lagos Glaciares", "en": "Glacial Lakes" },
-            "description": { "es": "Web de turismo centrada en explorar Bootstrap. Sin responsive.", "en": "Tourism website focused on exploring Bootstrap. No responsive." },
+            "title": {
+                "es": "Lagos Glaciares",
+                "en": "Glacial Lakes"
+            },
+            "description": {
+                "es": "Web de turismo centrada en explorar Bootstrap. Sin responsive.",
+                "en": "Tourism website focused on exploring Bootstrap. No responsive."
+            },
             "url": "https://alvarogreg.github.io/LakesWeb/",
             "image": "res/webprojects/lakes.png",
-            "alt": { "es": "Lagos Glaciares", "en": "Glacial Lakes" },
-            "linkText": { "es": "Visitar sitio", "en": "Visit site" }
+            "alt": {
+                "es": "Lagos Glaciares",
+                "en": "Glacial Lakes"
+            },
+            "linkText": {
+                "es": "Visitar sitio",
+                "en": "Visit site"
+            }
         },
         {
-            "title": { "es": "Casa Rural Trefacio", "en": "Trefacio Country House" },
-            "description": { "es": "Landing page por encargo para una casa rural, destacando la galería y los enlaces sociales.", "en": "Commissioned landing page for a country house, highlighting its gallery and social links." },
+            "title": {
+                "es": "Casa Rural Trefacio",
+                "en": "Trefacio Country House"
+            },
+            "description": {
+                "es": "Landing page por encargo para una casa rural, destacando la galería y los enlaces sociales.",
+                "en": "Commissioned landing page for a country house, highlighting its gallery and social links."
+            },
             "url": "https://alvarogreg.github.io/CasaRural/",
             "image": "res/webprojects/casarural.png",
-            "alt": { "es": "Portada casa rural", "en": "Country house cover" },
-            "linkText": { "es": "Visitar sitio", "en": "Visit site" }
+            "alt": {
+                "es": "Portada casa rural",
+                "en": "Country house cover"
+            },
+            "linkText": {
+                "es": "Visitar sitio",
+                "en": "Visit site"
+            },
+            "tags": [
+                {
+                    "id": "html",
+                    "label": {
+                        "es": "HTML",
+                        "en": "HTML"
+                    }
+                },
+                {
+                    "id": "css",
+                    "label": {
+                        "es": "CSS",
+                        "en": "CSS"
+                    }
+                },
+                {
+                    "id": "landing-page",
+                    "label": {
+                        "es": "Landing page",
+                        "en": "Landing page"
+                    }
+                },
+                {
+                    "id": "responsive-design",
+                    "label": {
+                        "es": "Diseño responsive",
+                        "en": "Responsive design"
+                    }
+                }
+            ]
+        },
+        {
+            "title": {
+                "es": "Super Bob Spang",
+                "en": "Super Bob Spang"
+            },
+            "description": {
+                "es": "Sin terminar. Videojuego arcade retro programado desde cero con físicas de burbujas y animaciones propias.",
+                "en": "Ongoing. Retro arcade game programmed from scratch, with bubble physics and custom animations."
+            },
+            "url": "https://github.com/AlvaroGReg/SuperPang-web-2023",
+            "image": "res/other/img-bobspang.png",
+            "alt": {
+                "es": "Captura del proyecto",
+                "en": "Project screenshot"
+            },
+            "linkText": {
+                "es": "Ver repositorio",
+                "en": "View repository"
+            },
+            "tags": [
+                {
+                    "id": "javascript",
+                    "label": {
+                        "es": "JavaScript",
+                        "en": "JavaScript"
+                    }
+                },
+                {
+                    "id": "html",
+                    "label": {
+                        "es": "HTML",
+                        "en": "HTML"
+                    }
+                },
+                {
+                    "id": "css",
+                    "label": {
+                        "es": "CSS",
+                        "en": "CSS"
+                    }
+                },
+                {
+                    "id": "game-development",
+                    "label": {
+                        "es": "Desarrollo de videojuegos",
+                        "en": "Game development"
+                    }
+                },
+                {
+                    "id": "physics",
+                    "label": {
+                        "es": "Físicas",
+                        "en": "Physics"
+                    }
+                }
+            ]
+        },
+        {
+            "title": {
+                "es": "Pokédex",
+                "en": "Pokédex"
+            },
+            "description": {
+                "es": "Uno de mis primeros proyectos, aprendiendo a hacer consultas APIs externas en JavaScript.",
+                "en": "One of my first projects for learning queries to external APIs in JavaScript."
+            },
+            "url": "https://alvarogreg.github.io/Web-Pokedex/",
+            "image": "res/other/img-pokedex.png",
+            "alt": {
+                "es": "Web Pokédex",
+                "en": "Pokédex website"
+            },
+            "linkText": {
+                "es": "Ver proyecto",
+                "en": "View project"
+            },
+            "tags": [
+                {
+                    "id": "javascript",
+                    "label": {
+                        "es": "JavaScript",
+                        "en": "JavaScript"
+                    }
+                },
+                {
+                    "id": "rest-api",
+                    "label": {
+                        "es": "API REST",
+                        "en": "REST API"
+                    }
+                },
+                {
+                    "id": "frontend",
+                    "label": {
+                        "es": "Frontend",
+                        "en": "Frontend"
+                    }
+                }
+            ]
         }
     ]
 }
