@@ -27,15 +27,18 @@ server.listen(PORT, function () {
     console.log("Servidor iniciado en el puerto ".concat(PORT));
 });
 
-function sendfile(path, res){
+function sendfile(filePath, res){
 
-    fs.readFile(path, function (err, data) {
+    fs.readFile(filePath, function (err, data) {
 
         if (err) {
             res.writeHead(404, {'Content-Type': 'text/html;charset=utf-8'})
             res.end('Página no encontrada')
         }else {
-            res.writeHead(200);
+            var headers = path.extname(filePath).toLowerCase() === '.svg'
+                ? {'Content-Type': 'image/svg+xml'}
+                : {};
+            res.writeHead(200, headers);
             res.end(data);
         }
     });
