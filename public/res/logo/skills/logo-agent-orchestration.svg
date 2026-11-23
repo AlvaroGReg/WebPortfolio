@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Agent orchestration</title>
+  <mask id="agents-cutout">
+    <rect width="128" height="128" fill="#fff"/>
+    <g fill="none" stroke="#000" stroke-linecap="round" stroke-width="10">
+      <path d="M64 41v27M47 78 29 96M81 78l18 18"/>
+    </g>
+    <circle cx="64" cy="25" r="19" fill="#000"/>
+    <circle cx="24" cy="104" r="18" fill="#000"/>
+    <circle cx="104" cy="104" r="18" fill="#000"/>
+    <circle cx="64" cy="75" r="19" fill="#000"/>
+    <circle cx="64" cy="25" r="6" fill="#fff"/>
+    <circle cx="24" cy="104" r="6" fill="#fff"/>
+    <circle cx="104" cy="104" r="6" fill="#fff"/>
+    <circle cx="64" cy="75" r="6" fill="#fff"/>
+  </mask>
+  <rect width="128" height="128" fill="#000" mask="url(#agents-cutout)"/>
+</svg>

@@ -67,6 +67,16 @@
             "alt": "Codex"
         },
         {
+            "name": "SDD",
+            "icon": "res/logo/skills/logo-sdd.svg",
+            "alt": "Desarrollo guiado por especificaciones (SDD)"
+        },
+        {
+            "name": "Orquestación agéntica",
+            "icon": "res/logo/skills/logo-agent-orchestration.svg",
+            "alt": "Orquestación agéntica"
+        },
+        {
             "name": "Docker",
             "icon": "res/logo/skills/logo-docker.png",
             "alt": "Docker"

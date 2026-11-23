@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Spec-driven development</title>
+  <mask id="document-cutout">
+    <rect width="128" height="128" fill="#fff"/>
+    <path d="M28 15h51l21 21v77H28z" fill="#000"/>
+    <path d="M79 15v23h21M42 54h42M42 69h32M42 84h19" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+    <path d="m68 96 9 9 18-21" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  </mask>
+  <rect width="128" height="128" fill="#000" mask="url(#document-cutout)"/>
+</svg>
