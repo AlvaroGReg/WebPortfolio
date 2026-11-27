@@ -59,8 +59,7 @@ var renderOtherProjects = function (data) {
         var itemTags = (item.tags || []).map(function (tag) {
             return "<span class=\"project-card-tag\">" + tag.label + "</span>";
         }).join('');
-        var imageMode = item.image.slice(-4) === '.svg' || item.image.indexOf('dockerino-lamborgino-icon') !== -1 || item.image.indexOf('ez-nihongo') !== -1;
-        return "<article class=\"project-card" + (imageMode ? " project-card--contain" : "") + "\">\n" +
+        return "<article class=\"project-card\">\n" +
             "<div class=\"project-art\">\n" +
             "<img src=\"" + item.image + "\" alt=\"" + item.alt + "\" loading=\"lazy\">\n" +
             "</div>\n" +
