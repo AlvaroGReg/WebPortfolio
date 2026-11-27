@@ -1,0 +1,31 @@
+/*ABOUT ME*/
+.aboutme {
+    display: flex;
+    justify-content: center;
+}
+
+.aboutme>.aboutdata {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: justify;
+    width: 60%;
+
+    @media (width <=780px) {
+        width: 100%;
+    }
+}
+
+@media (max-width: 720px) {
+    .aboutme>.aboutdata>p {
+        text-align: left;
+    }
+}
+
+@media (width <=480px) {
+    .aboutme>.aboutdata>p {
+        font-size: 1.1em;
+    }
+}
+

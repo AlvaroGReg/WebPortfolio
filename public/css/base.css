@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: 'basictext';
+    src: url('../res/fonts/Champagne\ &\ Limousines.ttf');
+}
+
+html {
+    --header-block-size: 3.5rem;
+    --section-inline-gutter: clamp(1.25rem, 5vw, 5rem);
+    scroll-behavior: smooth;
+    scroll-padding-block-start: var(--header-block-size);
+    scroll-snap-type: y proximity;
+    scrollbar-color: var(--scroll-bar) var(--scroll-background);
+    scrollbar-width: thin;
+}
+
+/* Theme-aware scrollbars for the document and overflowed project lists. */
+* {
+    scrollbar-color: var(--scroll-bar) var(--scroll-background);
+    scrollbar-width: thin;
+}
+
+*::-webkit-scrollbar {
+    width: 0.75rem;
+    height: 0.75rem;
+}
+
+*::-webkit-scrollbar-track {
+    background: var(--scroll-background);
+    border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb {
+    background: var(--scroll-bar);
+    border: 3px solid var(--scroll-background);
+    border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background: var(--color-accent);
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--font-color);
+    padding: 1rem 1.75rem;
+    border-radius: .5rem;
+    font-weight: 500;
+    transition: 1s;
+    width: fit-content;
+    margin-top: 10px;
+    cursor: pointer;
+    opacity: 0;
+}
+
+.visibleanimation {
+    opacity: 1;
+}
+
+.button:hover {
+    background-color: var(--color-accent);
+}
+
+p,
+h1,
+h2,
+h3,
+h4 {
+    color: var(--font-color);
+    font-family: 'basictext';
+}
+
+p {
+    font-size: 1.4em;
+}
+
+a:-webkit-any-link {
+    color: var(--font-color);
+    width: fit-content;
+    transition: 1s;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+}
+
+
+i {
+    color: var(--font-color);
+}
+
+i:hover {
+    color: var(--color-accent);
+}
+
+.theme-dark {
+    --background-color: #111827;
+    --background-second: #1f2937;
+
+    --font-color: #f3f4f6;
+    --font-color2: #111827;
+
+    --shade: rgba(15, 23, 42, 0.78);
+
+    --primary-color: #334155;
+    --secondary-color: #475569;
+    --color-accent: #8ba8d9;
+
+    --scroll-background: #475569;
+    --scroll-bar: #cbd5e1;
+}
+
+.theme-light {
+    --background-color: #f4efe8;
+    --background-second: #e6ddd1;
+
+    --font-color: #233143;
+    --font-color2: #f8f5ef;
+
+    --shade: rgba(255, 255, 255, 0.82);
+
+    --primary-color: #d8d6e8;
+    --secondary-color: #c4b7a6;
+    --color-accent: #7f95b8;
+
+    --scroll-background: #cbbca8;
+    --scroll-bar: #5e6780;
+}
+
+body {
+    background: linear-gradient(90deg, var(--background-color) 50%, var(--background-second) 90%);
+    overflow-x: hidden;
+}
+
+img {
+    color: var(--font-color);
+    text-align: center;
+    animation: blink 4s linear;
+}
+
+
+@keyframes blink {
+    0% {
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    40% {
+        opacity: 0;
+    }
+
+    60% {
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/*SCROLLEABLE*/
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    width: 100%;
+    min-height: 100svh;
+    padding-block-start: var(--header-block-size);
+    overflow: visible;
+    position: relative;
+}
+
+.wrapper {
+    width: 100%;
+}
+
+section {
+    min-height: calc(100svh - var(--header-block-size));
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem var(--section-inline-gutter) 2rem;
+    scroll-snap-align: start;
+}
+
+.sectiontitle {
+    margin-bottom: 5vh;
+    font-size: 2em;
+    font-weight: 600;
+    overflow: hidden;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.1s;
+}
+
+.animation3s {
+    animation: write 3s;
+}
+
+.opacity1 {
+    opacity: 1;
+}
+
+@keyframes write {
+    0% {
+        width: 0;
+    }
+
+    100% {
+        width: 100%;
+    }
+}
+
+.background {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+

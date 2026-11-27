@@ -1,0 +1,210 @@
+/*HEADER*/
+header {
+    background: linear-gradient(45deg, var(--background-color) 20%, var(--background-second) 90%);
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+header>nav {
+    height: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-inline: clamp(1rem, 3vw, 2.5rem);
+}
+
+header>nav>.navM {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    z-index: 100;
+}
+
+header>nav>.navtoggle {
+    position: absolute;
+    left: 0px;
+    top: -150px;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+header>nav>.navtoggle>.bx-grid-alt {
+    font-size: 2.5em;
+}
+
+header>nav>.navM>.navclose>.bx-x {
+    font-size: 1.56em;
+}
+
+header>nav>.navM>.navclose {
+    position: absolute;
+    right: 0;
+    top: -150px;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+header>nav>.navM>ul {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    column-gap: 0.5rem;
+    font-weight: 500;
+    font-size: 1em;
+}
+
+header>nav>.navM>ul>a {
+    height: 100%;
+    width: 15%;
+    z-index: 100;
+    cursor: pointer;
+}
+
+header>nav>.navM>ul>a>li {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    white-space: nowrap;
+}
+
+header>nav>.navM>ul>a:hover,
+header>nav>.navM>ul>a.active {
+    background-color: var(--color-accent);
+    transition: 0.5s ease-out;
+}
+
+header>nav>.iconsmargin {
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+}
+
+.language-select {
+    border: 1px solid var(--secondary-color);
+    border-radius: .35rem;
+    background: var(--primary-color);
+    color: var(--font-color);
+    cursor: pointer;
+    font-family: 'basictext';
+    font-size: 1rem;
+    padding: .35rem 2.15rem .35rem .6rem;
+}
+
+.language-select:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.bx-sun {
+    cursor: pointer;
+    font-size: 2em;
+}
+
+/*DOTS*/
+.margindots {
+    position: fixed;
+    margin: auto;
+    background-color: var(--shade);
+    display: flex;
+    flex-direction: column;
+    right: -15px;
+    top: 0;
+    bottom: 0;
+    height: fit-content;
+    z-index: 99;
+    transition: 0.5s;
+    border-radius: 25px 0 0 25px;
+}
+
+.margindots:hover {
+    right: 0;
+}
+
+.margindots>.dot {
+    height: 15px;
+    width: 15px;
+    margin: 10px;
+    background-color: var(--font-color);
+    border-radius: 50%;
+    display: inline-block;
+    transition: 0.8s;
+    cursor: pointer;
+}
+
+.margindots>.dot:hover,
+.margindots>.dot.marked {
+    scale: 1.5;
+}
+
+@media (max-width: 720px) {
+    header>nav {
+        height: unset;
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    header>nav .navtoggle {
+        position: unset;
+    }
+
+    .navM {
+        position: fixed;
+        top: -150%;
+        width: 100vw;
+        left: 0;
+        padding: 3.5rem 0;
+        transition: 0.4s;
+        border-radius: 0 0 1.5rem 1.5rem;
+        background-color: var(--background-color);
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        height: fit-content !important;
+    }
+
+    header>nav>.navM>.navclose {
+        top: 0;
+    }
+
+    header>nav>.navM>ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: fit-content;
+    }
+
+    header>nav>.navM>ul>a {
+        height: fit-content;
+        width: fit-content;
+    }
+
+    header>nav>.navM>ul>a>li {
+        height: fit-content;
+    }
+
+    header>nav>.navM>ul>a>li>p {
+        font-size: 3em;
+    }
+}
+
+.show-menu {
+    top: 0;
+}
+
