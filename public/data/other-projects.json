@@ -316,6 +316,42 @@
         },
         {
             "title": {
+                "es": "Skills",
+                "en": "Skills"
+            },
+            "description": {
+                "es": "Repositorio de skills para ampliar las capacidades de agentes de IA.",
+                "en": "Repository of skills for extending AI agents' capabilities."
+            },
+            "url": "https://github.com/AlvaroGReg/skills",
+            "image": "res/logo/skills/logo-agent-orchestration.svg",
+            "alt": {
+                "es": "Icono de orquestación de agentes de IA",
+                "en": "AI agent orchestration icon"
+            },
+            "linkText": {
+                "es": "Ver repositorio",
+                "en": "View repository"
+            },
+            "tags": [
+                {
+                    "id": "ai-agent-orchestration",
+                    "label": {
+                        "es": "Skills para agentes de IA",
+                        "en": "AI agent skills"
+                    }
+                },
+                {
+                    "id": "opencode",
+                    "label": {
+                        "es": "OpenCode",
+                        "en": "OpenCode"
+                    }
+                }
+            ]
+        },
+        {
+            "title": {
                 "es": "MechabellumUtil",
                 "en": "MechabellumUtil"
             },
