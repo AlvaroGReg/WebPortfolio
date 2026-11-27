@@ -316,8 +316,8 @@
         },
         {
             "title": {
-                "es": "Skills",
-                "en": "Skills"
+                "es": "AGReg Skills",
+                "en": "AGReg Skills"
             },
             "description": {
                 "es": "Repositorio de skills para ampliar las capacidades de agentes de IA.",
