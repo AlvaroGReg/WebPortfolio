@@ -39,14 +39,17 @@ var renderOtherProjects = function (data) {
 
     if (tagsContainer) {
         tagsContainer.setAttribute('aria-label', data.filtersLabel);
-        tagsContainer.innerHTML = tags.map(function (tag) {
+        var allFilter = "<button class=\"project-tag" + (!selectedOtherProjectTag ? " is-selected" : "") +
+            "\" type=\"button\" data-tag-id=\"all\" aria-pressed=\"" + (!selectedOtherProjectTag) + "\">" +
+            i18n.getTranslation('projects.allFilter') + "</button>";
+        tagsContainer.innerHTML = allFilter + tags.map(function (tag) {
             var isSelected = tag.id === selectedOtherProjectTag;
             return "<button class=\"project-tag" + (isSelected ? " is-selected" : "") + "\" type=\"button\" data-tag-id=\"" + tag.id + "\" aria-pressed=\"" + isSelected + "\">" + tag.label + "</button>";
         }).join('');
         tagsContainer.querySelectorAll('.project-tag').forEach(function (tagButton) {
             tagButton.addEventListener('click', function () {
                 var tagId = tagButton.getAttribute('data-tag-id');
-                selectedOtherProjectTag = selectedOtherProjectTag === tagId ? null : tagId;
+                selectedOtherProjectTag = tagId === 'all' || selectedOtherProjectTag === tagId ? null : tagId;
                 renderOtherProjects(localizedDataSources['data/other-projects.json'].data);
             });
         });
@@ -56,22 +59,20 @@ var renderOtherProjects = function (data) {
         var itemTags = (item.tags || []).map(function (tag) {
             return "<span class=\"project-card-tag\">" + tag.label + "</span>";
         }).join('');
-        return "<article>\n" +
-            "<div class=\"visiblediv\">\n" +
-            "<img src=\"" + item.image + "\" alt=\"" + item.alt + "\">\n" +
+        var imageMode = item.image.slice(-4) === '.svg' || item.image.indexOf('dockerino-lamborgino-icon') !== -1 || item.image.indexOf('ez-nihongo') !== -1;
+        return "<article class=\"project-card" + (imageMode ? " project-card--contain" : "") + "\">\n" +
+            "<div class=\"project-art\">\n" +
+            "<img src=\"" + item.image + "\" alt=\"" + item.alt + "\" loading=\"lazy\">\n" +
             "</div>\n" +
-            "<div class=\"invisiblediv\">\n" +
+            "<div class=\"project-card-content\">\n" +
+            "<div class=\"project-card-heading\"><h3>" + item.title + "</h3>" +
+            "<a class=\"project-visit\" href=\"" + item.url + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + item.linkText + " <span aria-hidden=\"true\">↗</span></a></div>\n" +
             "<p>" + item.description + "</p>\n" +
             "<div class=\"project-card-tags\">" + itemTags + "</div>\n" +
-            "<a href=\"" + item.url + "\" target=\"_blank\">" + item.linkText + " &gt;</a>\n" +
             "</div>\n" +
             "</article>";
     }).join('');
 
-    var sectionTitle = container.closest('section').querySelector('.sectiontitle');
-    if (sectionTitle) {
-        sectionTitle.textContent = data.sectionTitle;
-    }
 };
 
 var renderSkills = function (data) {
@@ -150,25 +151,13 @@ loadJsonData('data/other-projects.json', renderOtherProjects);
 loadJsonData('data/skills.json', renderSkills);
 loadJsonData('data/contact.json', renderContact);
 
-// SCROLL FIXES IN SECTIONS//
-var scrolling = 0;
-var scrollFlag = 1;
-var sectionPositions = {
-    home: 0,
-    about: -100,
-    other: -200,
-    skills: -300,
-    contact: -400
-};
+// Native scrolling keeps the full-screen section journey without intercepting wheel input.
 var sectionIdByPosition = {
     0: 'home',
     '-100': 'about',
     '-200': 'other',
     '-300': 'skills',
     '-400': 'contact'
-};
-var isMobileViewport = function () {
-    return window.matchMedia('(max-width: 768px)').matches || window.matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window || navigator.maxTouchPoints > 0;
 };
 var getSectionIdFromPosition = function (position) {
     var normalizedPosition = String(position);
@@ -194,72 +183,18 @@ var updateActiveState = function (sectionId) {
         dotTarget.classList.add('marked');
     }
 };
-var changeActive = function (position) {
-    var sectionId = getSectionIdFromPosition(position);
-    updateActiveState(sectionId);
-};
 var scrollToSection = function (sectionId) {
     var targetSection = document.getElementById(sectionId);
     if (!targetSection) {
         return;
     }
 
-    if (isMobileViewport()) {
-        targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        updateActiveState(sectionId);
-        return;
-    }
-
-    var targetPosition = sectionPositions[sectionId];
-    if (targetPosition === undefined) {
-        return;
-    }
-
-    wrapperScroll(targetPosition);
-};
-var scrollEvent = function (event) {
-    if (event.deltaY < 0 && scrolling < 0) {
-        scrolling += 100;
-    }
-    else if (event.deltaY > 0 && scrolling > -400) {
-        scrolling -= 100;
-    }
-    wrapperScroll(scrolling);
+    targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
 };
 function wrapperScroll(sectionPosition) {
     var parsedPosition = parseInt(sectionPosition, 10);
-    if (isMobileViewport()) {
-        var mobileSectionId = getSectionIdFromPosition(parsedPosition);
-        scrollToSection(mobileSectionId);
-        return;
-    }
-
-    scrolling = parsedPosition;
-    var wrapper = myDocument.getElementById("wrapper");
-    if (wrapper) {
-        wrapper.style.transform = 'translateY(' + parsedPosition + 'vh)';
-    }
-    changeActive(parsedPosition);
+    scrollToSection(getSectionIdFromPosition(parsedPosition));
 }
-window.addEventListener('wheel', function (event) {
-    if (isMobileViewport()) {
-        return;
-    }
-
-    if (scrollFlag === 1) {
-        setTimeout(function () {
-            scrollEvent(event);
-            scrollFlag = 1;
-        }, 500);
-        scrollFlag = 0;
-    }
-}, { passive: true });
-window.addEventListener('resize', function () {
-    if (isMobileViewport()) {
-        return;
-    }
-    wrapperScroll(scrolling);
-});
 var sectionObserver = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -267,7 +202,7 @@ var sectionObserver = new IntersectionObserver(function (entries) {
             updateActiveState(sectionId);
         }
     });
-}, { threshold: 0.4 });
+}, { threshold: 0.55 });
 document.querySelectorAll('main section').forEach(function (section) {
     sectionObserver.observe(section);
 });

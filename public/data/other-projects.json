@@ -36,6 +36,13 @@
                     }
                 },
                 {
+                    "id": "typescript",
+                    "label": {
+                        "es": "TypeScript",
+                        "en": "TypeScript"
+                    }
+                },
+                {
                     "id": "aspnet-core",
                     "label": {
                         "es": "ASP.NET Core",
@@ -104,6 +111,13 @@
                     "label": {
                         "es": "PostgreSQL",
                         "en": "PostgreSQL"
+                    }
+                },
+                {
+                    "id": "typescript",
+                    "label": {
+                        "es": "TypeScript",
+                        "en": "TypeScript"
                     }
                 },
                 {
@@ -271,10 +285,10 @@
                     }
                 },
                 {
-                    "id": "css",
+                    "id": "frontend",
                     "label": {
-                        "es": "React",
-                        "en": "React"
+                        "es": "Frontend",
+                        "en": "Frontend"
                     }
                 },
                 {
@@ -296,13 +310,6 @@
                     "label": {
                         "es": "Físicas",
                         "en": "Physics"
-                    }
-                },
-                {
-                    "id": "frontend",
-                    "label": {
-                        "es": "Frontend",
-                        "en": "Frontend"
                     }
                 }
             ]
@@ -346,13 +353,6 @@
                     "label": {
                         "es": "Algoritmos",
                         "en": "Algorithms"
-                    }
-                },
-                {
-                    "id": "frontend",
-                    "label": {
-                        "es": "Front-End",
-                        "en": "Front-End"
                     }
                 }
             ]

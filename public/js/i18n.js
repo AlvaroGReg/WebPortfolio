@@ -17,6 +17,9 @@
                 contact: 'Contactar'
             },
             projects: {
+                title: 'Proyectos.',
+                intro: 'Experimentos, herramientas y productos construidos para resolver algo concreto — y seguir aprendiendo por el camino.',
+                allFilter: 'Todos',
                 legacyLink: 'Ver proyectos antiguos y de aprendizaje'
             },
             legacy: {
@@ -48,6 +51,9 @@
                 contact: 'Get in touch'
             },
             projects: {
+                title: 'Projects.',
+                intro: 'Experiments, tools, and products built to solve something concrete — and keep learning along the way.',
+                allFilter: 'All',
                 legacyLink: 'Browse older learning projects'
             },
             legacy: {
@@ -128,6 +134,7 @@
     }
     window.i18n = {
         localizeData: localizeData,
+        getTranslation: getTranslation,
         getLanguage: function () { return currentLanguage; },
         setLanguage: setLanguage
     };
