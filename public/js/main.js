@@ -61,7 +61,7 @@ var renderOtherProjects = function (data) {
         }).join('');
         return "<article class=\"project-card\">\n" +
             "<div class=\"project-art\">\n" +
-            "<img src=\"" + item.image + "\" alt=\"" + item.alt + "\" loading=\"lazy\">\n" +
+            "<img src=\"" + item.image + "\" alt=\"" + item.alt + "\">\n" +
             "</div>\n" +
             "<div class=\"project-card-content\">\n" +
             "<div class=\"project-card-heading\"><h3>" + item.title + "</h3>" +
